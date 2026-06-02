@@ -1,0 +1,114 @@
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Contact <span>Us</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">Reach out for bulk orders, dealer inquiries, product pricing, or any business queries. Our team responds promptly.</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Left: Offices & Info -->
+      <div class="contact-info">
+        <h3 class="ci-heading">Our Offices</h3>
+        <div class="office-cards">
+          <div class="office-card" *ngFor="let o of offices">
+            <div class="oc-header">
+              <div class="oc-icon"><i [class]="o.icon"></i></div>
+              <div>
+                <strong>{{ o.city }}</strong>
+                <span>{{ o.label }}</span>
+              </div>
+            </div>
+            <p class="oc-address"><i class="fas fa-map-marker-alt"></i> {{ o.address }}</p>
+            <p class="oc-phone"><i class="fas fa-phone"></i> {{ o.phone }}</p>
+            <p class="oc-phone" *ngIf="o.phone2"><i class="fas fa-phone-alt"></i> {{ o.phone2 }}</p>
+            <p class="oc-email"><i class="fas fa-envelope"></i> {{ o.email }}</p>
+          </div>
+        </div>
+
+        <!-- Quick contacts -->
+        <div class="quick-contacts">
+          <a class="qc-btn whatsapp" href="https://wa.me/919894000000" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <div><strong>WhatsApp</strong><span>Quick Response</span></div>
+          </a>
+          <a class="qc-btn phone" href="tel:+919894000000">
+            <i class="fas fa-phone-alt"></i>
+            <div><strong>Call Now</strong><span>Mon–Sat 9am–7pm</span></div>
+          </a>
+        </div>
+
+        <!-- Service areas -->
+        <div class="service-areas">
+          <h4><i class="fas fa-map-marked-alt"></i> We Serve Across Tamil Nadu</h4>
+          <div class="area-tags">
+            <span *ngFor="let area of ['Madurai','Chennai','Coimbatore','Trichy','Salem','Tirunelveli','Erode','Vellore','Thanjavur','Tiruppur','Dindigul','Nagercoil']">{{ area }}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-wrap">
+        <div class="form-header">
+          <h3>Send Us an Enquiry</h3>
+          <p>Fill in the details and we'll get back within 24 hours</p>
+        </div>
+
+        <div class="success-msg" *ngIf="submitted">
+          <i class="fas fa-check-circle"></i>
+          <div>
+            <strong>Thank you! We'll contact you soon.</strong>
+            <span>Your enquiry has been received.</span>
+          </div>
+        </div>
+
+        <form class="contact-form" (ngSubmit)="submitForm()" *ngIf="!submitted">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <div class="input-wrap">
+              <i class="fas fa-user"></i>
+              <input type="text" [(ngModel)]="form.name" name="name" placeholder="Enter your full name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <div class="input-wrap">
+              <i class="fas fa-phone"></i>
+              <input type="tel" [(ngModel)]="form.phone" name="phone" placeholder="+91 98XXX XXXXX" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Business Name</label>
+            <div class="input-wrap">
+              <i class="fas fa-store"></i>
+              <input type="text" [(ngModel)]="form.business" name="business" placeholder="Your shop/company name">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Your Message / Requirements *</label>
+            <div class="input-wrap textarea-wrap">
+              <i class="fas fa-comment-alt"></i>
+              <textarea [(ngModel)]="form.message" name="message" placeholder="Tell us about your product requirements, order quantity, location..." rows="5" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary form-submit">
+            <i class="fas fa-paper-plane"></i> Send Enquiry
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-section">
+      <div class="map-placeholder">
+        <i class="fas fa-map-marked-alt"></i>
+        <h4>Find Us in Madurai</h4>
+        <p>123 Textile Market Street, Madurai – 625001, Tamil Nadu, India</p>
+        <a href="https://maps.google.com?q=Madurai+Textile+Market" target="_blank" class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:50px;font-size:0.9rem;font-weight:600;background:linear-gradient(135deg,#7B1A1A,#a32424);color:#fff;cursor:pointer;border:none;text-decoration:none;">
+          <i class="fas fa-directions"></i> Get Directions
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,53 @@
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Our Product <span>Portfolio</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">From premium home textiles to industrial uniforms and wholesale fabrics — we supply quality products from India's top brands across Tamil Nadu.</p>
+    </div>
+
+    <!-- Tab Navigation -->
+    <div class="product-tabs">
+      <button
+        class="tab-btn"
+        *ngFor="let cat of categories"
+        [class.active]="activeTab === cat.id"
+        (click)="setTab(cat.id)"
+      >
+        <i [class]="cat.icon"></i>
+        <span>{{ cat.label }}</span>
+      </button>
+    </div>
+
+    <!-- Product Cards -->
+    <div class="products-grid">
+      <div class="product-card" *ngFor="let product of products[activeTab]">
+        <div class="product-icon-wrap" [style.background]="product.color + '18'">
+          <div class="product-icon" [style.background]="product.color">
+            <i [class]="product.icon"></i>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-tag">{{ product.tag }}</span>
+          <h3 class="product-name">{{ product.name }}</h3>
+          <p class="product-desc">{{ product.desc }}</p>
+          <a class="product-link" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">
+            Enquire Now <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="products-cta">
+      <div class="cta-text">
+        <h3>Looking for Bulk Orders or Custom Requirements?</h3>
+        <p>We supply to retailers, institutions, and distributors across Tamil Nadu with competitive pricing and reliable delivery.</p>
+      </div>
+      <button class="btn-gold" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">
+        <i class="fas fa-phone"></i> Get a Quote
+      </button>
+    </div>
+  </div>
+</section>

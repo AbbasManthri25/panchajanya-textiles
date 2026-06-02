@@ -1,0 +1,69 @@
+<section class="brands-section" id="brands">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Our Partners</span>
+      <h2 class="section-title">Authorized <span>Brand Distributor</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">Panchajanya Textiles is the proud authorized distributor in Tamil Nadu for India's most trusted and premium home textile brands.</p>
+    </div>
+
+    <!-- Brands Grid -->
+    <div class="brands-grid">
+      <div class="brand-card" *ngFor="let brand of brands">
+        <div class="brand-header" [style.background]="brand.accent">
+          <div class="brand-badge-wrap">
+            <div class="brand-icon-circle" [style.background]="brand.color">
+              <i [class]="brand.icon"></i>
+            </div>
+            <span class="auth-badge"><i class="fas fa-shield-alt"></i> Authorized</span>
+          </div>
+          <div class="brand-name-block">
+            <h3 class="brand-name" [style.color]="brand.color">{{ brand.name }}</h3>
+            <p class="brand-tagline">{{ brand.tagline }}</p>
+            <span class="brand-est">{{ brand.est }}</span>
+          </div>
+        </div>
+        <div class="brand-body">
+          <p class="brand-desc">{{ brand.description }}</p>
+          <div class="brand-products">
+            <span class="bp-label">Key Products:</span>
+            <div class="bp-tags">
+              <span class="bp-tag" *ngFor="let p of brand.products">{{ p }}</span>
+            </div>
+          </div>
+          <button class="brand-cta" (click)="scrollToContact()">
+            Enquire About {{ brand.name }} <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust Banner -->
+    <div class="trust-banner">
+      <div class="trust-item">
+        <i class="fas fa-certificate"></i>
+        <span>100% Authentic Products</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <i class="fas fa-shield-alt"></i>
+        <span>Authorized Distributor</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <i class="fas fa-tags"></i>
+        <span>Best Distributor Pricing</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <i class="fas fa-truck"></i>
+        <span>Pan Tamil Nadu Supply</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <i class="fas fa-headset"></i>
+        <span>Dedicated Support</span>
+      </div>
+    </div>
+  </div>
+</section>

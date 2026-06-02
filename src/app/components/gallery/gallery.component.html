@@ -1,0 +1,23 @@
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Product Showcase</span>
+      <h2 class="section-title">Our <span>Product Gallery</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">A glimpse of the premium home textiles, bedding collections, and hospitality products we supply from our authorized brand portfolio.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item" *ngFor="let item of items" [style.background]="item.bg">
+        <div class="gallery-overlay">
+          <div class="gallery-icon"><i [class]="item.icon"></i></div>
+          <div class="gallery-info">
+            <span class="gallery-tag">{{ item.tag }}</span>
+            <h4>{{ item.label }}</h4>
+            <p>{{ item.sub }}</p>
+          </div>
+        </div>
+        <div class="gallery-pattern"></div>
+      </div>
+    </div>
+  </div>
+</section>

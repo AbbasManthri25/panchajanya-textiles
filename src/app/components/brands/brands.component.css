@@ -1,0 +1,170 @@
+.brands-section {
+  padding: 100px 0;
+  background: var(--white);
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
+  margin-bottom: 60px;
+}
+
+.brand-card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.06);
+  transition: all 0.35s ease;
+  background: var(--white);
+}
+
+.brand-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 50px rgba(0,0,0,0.14);
+}
+
+/* Header */
+.brand-header {
+  padding: 28px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.brand-badge-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-icon-circle {
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.brand-icon-circle i { font-size: 1.4rem; color: #fff; }
+
+.auth-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(0,0,0,0.07);
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(0,0,0,0.6);
+  letter-spacing: 0.3px;
+}
+
+.brand-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.brand-tagline {
+  font-size: 0.82rem;
+  color: var(--gray);
+  margin-bottom: 4px;
+}
+
+.brand-est {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gray);
+  background: rgba(0,0,0,0.06);
+  padding: 3px 10px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+/* Body */
+.brand-body {
+  padding: 20px 24px 28px;
+}
+
+.brand-desc {
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.brand-products { margin-bottom: 20px; }
+
+.bp-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.bp-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.bp-tag {
+  background: var(--light);
+  color: var(--dark);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid var(--gray-light);
+}
+
+.brand-cta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: gap 0.2s ease;
+  padding: 0;
+}
+
+.brand-cta:hover { gap: 12px; }
+
+/* Trust Banner */
+.trust-banner {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
+  border-radius: 18px;
+  padding: 28px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  text-align: center;
+}
+
+.trust-item i { font-size: 1.4rem; color: var(--secondary-light); }
+.trust-item span { font-size: 0.82rem; font-weight: 500; opacity: 0.9; }
+.trust-divider { width: 1px; height: 40px; background: rgba(255,255,255,0.2); }
+
+@media (max-width: 768px) {
+  .brands-section { padding: 70px 0; }
+  .brands-grid { grid-template-columns: 1fr; }
+  .trust-banner { padding: 24px 16px; }
+  .trust-divider { display: none; }
+}

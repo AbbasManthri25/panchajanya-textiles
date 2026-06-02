@@ -1,0 +1,32 @@
+<nav class="navbar" [class.scrolled]="scrolled">
+  <div class="container nav-inner">
+    <!-- Logo -->
+    <a class="brand" (click)="scrollTo('#home')">
+      <div class="brand-icon">
+        <span class="brand-letter">P</span>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">Panchajanya</span>
+        <span class="brand-sub">Textiles · Madurai</span>
+      </div>
+    </a>
+
+    <!-- Desktop Nav -->
+    <ul class="nav-links" [class.open]="menuOpen">
+      <li *ngFor="let link of navLinks">
+        <a (click)="scrollTo(link.href)">{{ link.label }}</a>
+      </li>
+      <li>
+        <a class="nav-cta" (click)="scrollTo('#contact')">
+          <i class="fas fa-envelope"></i> Get Quote
+        </a>
+      </li>
+    </ul>
+
+    <!-- Hamburger -->
+    <button class="hamburger" (click)="toggleMenu()" [class.open]="menuOpen" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-overlay" [class.show]="menuOpen" (click)="toggleMenu()"></div>

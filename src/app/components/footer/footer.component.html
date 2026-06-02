@@ -1,0 +1,62 @@
+<footer class="footer">
+  <!-- Top footer -->
+  <div class="footer-top">
+    <div class="container footer-top-inner">
+      <div class="footer-brand">
+        <div class="fb-logo">
+          <div class="fb-icon">P</div>
+          <div class="fb-text">
+            <span class="fb-name">Panchajanya Textiles</span>
+            <span class="fb-sub">Madurai, Tamil Nadu</span>
+          </div>
+        </div>
+        <p class="fb-desc">Tamil Nadu's trusted authorized distributor for India's leading home textile brands since 1995. Serving retailers, institutions, and corporates with quality products and reliable service.</p>
+        <div class="fb-brands">
+          <span class="fb-brand-tag" *ngFor="let b of brands">{{ b }}</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li *ngFor="let link of links">
+            <a (click)="scrollTo(link.href)"><i class="fas fa-angle-right"></i> {{ link.label }}</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="fc-info">
+          <div class="fc-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>123 Textile Market Street,<br>Madurai – 625 001,<br>Tamil Nadu</span>
+          </div>
+          <div class="fc-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 98940 XXXXX<br>+91 98941 XXXXX</span>
+          </div>
+          <div class="fc-item">
+            <i class="fas fa-envelope"></i>
+            <span>info&#64;panchajanyatextiles.com</span>
+          </div>
+          <div class="fc-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon – Sat: 9:00 AM – 7:00 PM</span>
+          </div>
+        </div>
+        <a class="footer-wa" href="https://wa.me/919894000000" target="_blank">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; {{ currentYear }} Panchajanya Textiles, Madurai. All Rights Reserved.</p>
+      <p class="fb-auth">Authorized Distributor: Bombay Dyeing · Trident · Indo Count · Aspire · Memoir</p>
+    </div>
+  </div>
+</footer>
